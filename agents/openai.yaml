@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 造物主｜黄金圈演讲法则"
+  short_description: "用黄金圈法则搭建真正能打动目标客户的演讲核心逻辑"
+  default_prompt: "Use $ai-creator-golden-circle-speech to build a customer-facing speech around Why, How, and What."
